@@ -1,0 +1,1 @@
+## ⬇ Download [Folder Mapper Installer](https://github.com/m0n0t0ny/Folder-Mapper-Python-Script/edit/main/installer.py)
