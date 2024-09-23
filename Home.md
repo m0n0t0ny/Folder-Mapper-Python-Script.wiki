@@ -1,6 +1,6 @@
 # Folder Mapper
 
-## ⬇ Download [Folder Mapper Installer](https://github.com/m0n0t0ny/Folder-Mapper-Python-Script/edit/main/installer.py)
+## [⬇ Download Folder Mapper Installer](https://github.com/m0n0t0ny/Folder-Mapper-Python-Script/edit/main/installer.py)
 
 Folder Mapper is a simple, cross-platform application that generates a text-based map of your folder structure. It's perfect for getting a quick overview of your file organization or for documenting your directory structure.
 
